@@ -1,13 +1,5 @@
 # 🏡 Airbnb – Full Stack Property Rental Platform
 
-\<p align="center">   \<b>A Modern Airbnb-Inspired Full Stack Web Application\</b>   \<br/>   Explore. Book. Stay. Review. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge&logo=express](https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge\&logo=express)" />   \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" /> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Auth-JWT-orange?style=flat-square](https://img.shields.io/badge/Auth-JWT-orange?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Styling-Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwindcss](https://img.shields.io/badge/Styling-Tailwind%20CSS-38B2AC?style=flat-square\&logo=tailwindcss)" />   \<img src="[https://img.shields.io/badge/Booking-Enabled-success?style=flat-square](https://img.shields.io/badge/Booking-Enabled-success?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Ratings-Enabled-yellow?style=flat-square](https://img.shields.io/badge/Ratings-Enabled-yellow?style=flat-square)" /> \</p>
-
----
-
 ## 🌟 About The Project
 
 Airbnb is a full-stack property rental platform inspired by Airbnb, designed to provide users with a seamless experience of discovering properties, booking stays, and sharing their experiences through ratings and reviews.
